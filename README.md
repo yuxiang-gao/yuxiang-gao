@@ -1,21 +1,21 @@
-### Hi there 👋 Yuxiang Gao Here
-- 🤖 I study socially-aware mobile robots.
-- 📫 How to reach me:[yuxiang.gao@jhu.edu](mailto:yuxiang.gao@jhu.edu)
+### I teach robots how to learn.
 
+I'm Yuxiang Gao 高宇翔, founder & CEO of [COCO Matrix](https://www.ccmtrx.com/). We're building robots anyone can teach.
 
-![yuxiang-gao's GitHub stats](https://github-readme-stats.vercel.app/api?username=yuxiang-gao&show_icons=true&theme=cobalt)
+How I learned:
 
-<!--
-**yuxiang-gao/yuxiang-gao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```yaml
+pretraining:          Xi'an Jiaotong     # 2013
+imitation:            Johns Hopkins      # 2017
+exploration:          a PhD, left early  # 2019
+world models:         Fourier humanoids  # 2024
+in-context learning:  COCO Matrix        # now
+```
 
-Here are some ideas to get you started:
+Now it's the robots' turn:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [CO01](https://www.ccmtrx.com/research/co01/), our robot model: show it, correct it, let it try again
+- [XSteer](https://github.com/CoCoMatrix/XSteer), our open benchmark: do robots actually listen?
+- [gyx.lol](https://gyx.lol/), my site: teach a small one to find its charger
+
+[gaoyuxiang@cocomatrix.cn](mailto:gaoyuxiang@cocomatrix.cn) · [we're hiring](https://www.ccmtrx.com/#join)
